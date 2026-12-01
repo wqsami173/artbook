@@ -1,33 +1,21 @@
-# Simple Interest Calculator
+# Cars Dealership
 
-## Project Description
-This project is a simple interest calculator developed using Bash scripting. It calculates the simple interest based on the principal amount, annual rate of interest, and time period entered by the user.
+Full-stack web application for **Cars Dealership**, a U.S. car retailer where users can browse dealership branches, filter by state, view dealer details, and submit or read customer reviews.
 
-## Formula
-Simple Interest = (Principal × Rate × Time) / 100
+## Tech Stack
+- **Frontend:** React, HTML/CSS, JavaScript
+- **Backend:** Django, SQLite
+- **Microservices:** Node.js & Express with MongoDB (Dealerships & Reviews), Flask (Sentiment Analysis)
+- **DevOps & Deployment:** Git, GitHub Actions (CI/CD), Docker, Kubernetes, IBM Cloud Code Engine
 
-## Input
-The calculator accepts three inputs:
-- Principal amount
-- Annual rate of interest
-- Time period (in years)
+## Key Features
+- User authentication (login, logout, and registration)
+- Dealership directory with state filtering and dealer detail views
+- Customer review submission and sentiment analysis
+- Static informational pages (`About.html`, `Contact.html`)
 
-## Output
-The program calculates and displays the simple interest.
-
-## Technologies Used
-- Bash Scripting
-- Linux Command Line
-- Git
-- GitHub
-
-## How to Run
-1. Clone the repository.
-2. Open the terminal.
-3. Navigate to the project directory.
-4. Run the following command:
-
-bash simple-interest.sh
-
-## Author
-Md Miraj Islam Sami
+## Getting Started
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/wqsami173/artbook.git](https://github.com/wqsami173/artbook.git)
+   cd artbook
